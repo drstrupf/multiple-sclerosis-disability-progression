@@ -3,7 +3,7 @@ name = "multiple-sclerosis-disability-progression"
 version = "0.1.0"
 description = "Packages required for the EDSS annotation and visualization functionality."
 readme = "README.md"
-requires-python = ">=3.15"
+requires-python = ">=3.14"
 dependencies = [
     "lifelines>=0.30.0",
     "matplotlib>=3.11.2",
